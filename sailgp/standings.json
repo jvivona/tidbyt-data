@@ -1,22 +1,22 @@
 {
   "schema_version": "1.0",
   "source_url": "https://sailgp.com/results/all-seasons/",
-  "retrieved_at": "2026-11-29T10:34:01Z",
+  "retrieved_at": "2026-11-29T12:34:01Z",
   "season": "2026",
   "season_id": 6,
   "leaderboard_type": "championship",
-  "status": "Active",
-  "latest_regatta_id": 79,
+  "status": "Official",
+  "latest_regatta_id": 80,
   "standings": [
     {
       "position": 1,
-      "team_code": "AUS",
-      "team": "Australia",
-      "team_name": "BONDS Flying Roos",
-      "driver": "Tom Slingsby",
-      "points": 103,
+      "team_code": "SWE",
+      "team": "Sweden",
+      "team_name": "Artemis",
+      "driver": "Nathan Outteridge",
+      "points": 71,
       "points_adjustment": 0,
-      "rank_delta": 0
+      "rank_delta": 2
     },
     {
       "position": 2,
@@ -24,39 +24,39 @@
       "team": "Spain",
       "team_name": "Los Gallos",
       "driver": "Diego Botin",
-      "points": 86,
+      "points": 95,
       "points_adjustment": 0,
       "rank_delta": 0
     },
     {
       "position": 3,
-      "team_code": "SWE",
-      "team": "Sweden",
-      "team_name": "Artemis",
-      "driver": "Nathan Outteridge",
-      "points": 66,
+      "team_code": "AUS",
+      "team": "Australia",
+      "team_name": "BONDS Flying Roos",
+      "driver": "Tom Slingsby",
+      "points": 113,
       "points_adjustment": 0,
-      "rank_delta": 0
+      "rank_delta": -2
     },
     {
       "position": 4,
-      "team_code": "USA",
-      "team": "United States",
-      "team_name": "U.S. SailGP Team",
-      "driver": "Taylor Canfield",
-      "points": 59,
+      "team_code": "GBR",
+      "team": "Great Britain",
+      "team_name": "Emirates GBR",
+      "driver": "Dylan Fletcher",
+      "points": 61,
       "points_adjustment": 0,
       "rank_delta": 0
     },
     {
       "position": 5,
-      "team_code": "GBR",
-      "team": "Great Britain",
-      "team_name": "Emirates GBR",
-      "driver": "Dylan Fletcher",
-      "points": 53,
+      "team_code": "USA",
+      "team": "United States",
+      "team_name": "U.S. SailGP Team",
+      "driver": "Taylor Canfield",
+      "points": 61,
       "points_adjustment": 0,
-      "rank_delta": 0
+      "rank_delta": -1
     },
     {
       "position": 6,
@@ -64,9 +64,9 @@
       "team": "France",
       "team_name": "DS Automobiles FRA",
       "driver": "Quentin Delapierre",
-      "points": 52,
+      "points": 59,
       "points_adjustment": 5,
-      "rank_delta": 0
+      "rank_delta": 1
     },
     {
       "position": 7,
@@ -74,7 +74,7 @@
       "team": "Canada",
       "team_name": "NorthStar",
       "driver": "Giles Scott",
-      "points": 49,
+      "points": 50,
       "points_adjustment": 0,
       "rank_delta": 0
     },
@@ -86,10 +86,40 @@
       "driver": "Nicolai Sehested",
       "points": 42,
       "points_adjustment": 0,
-      "rank_delta": 0
+      "rank_delta": -3
     },
     {
       "position": 9,
+      "team_code": "ITA",
+      "team": "Italy",
+      "team_name": "Red Bull Italy",
+      "driver": "Phil Robertson",
+      "points": 40,
+      "points_adjustment": 0,
+      "rank_delta": 1
+    },
+    {
+      "position": 10,
+      "team_code": "GER",
+      "team": "Germany",
+      "team_name": "Germany by Deutsche Bank",
+      "driver": "Erik Heil",
+      "points": 40,
+      "points_adjustment": 0,
+      "rank_delta": 1
+    },
+    {
+      "position": 11,
+      "team_code": "NZL",
+      "team": "New Zealand",
+      "team_name": "Black Foils",
+      "driver": "Peter Burling",
+      "points": 40,
+      "points_adjustment": 0,
+      "rank_delta": 1
+    },
+    {
+      "position": 12,
       "team_code": "SUI",
       "team": "Switzerland",
       "team_name": "Explora Journeys Swiss",
@@ -97,36 +127,6 @@
       "points": 39,
       "points_adjustment": 0,
       "rank_delta": 0
-    },
-    {
-      "position": 10,
-      "team_code": "NZL",
-      "team": "New Zealand",
-      "team_name": "Black Foils",
-      "driver": "Peter Burling",
-      "points": 37,
-      "points_adjustment": 0,
-      "rank_delta": 2
-    },
-    {
-      "position": 11,
-      "team_code": "GER",
-      "team": "Germany",
-      "team_name": "Germany by Deutsche Bank",
-      "driver": "Erik Heil",
-      "points": 36,
-      "points_adjustment": 0,
-      "rank_delta": -1
-    },
-    {
-      "position": 12,
-      "team_code": "ITA",
-      "team": "Italy",
-      "team_name": "Red Bull Italy",
-      "driver": "Phil Robertson",
-      "points": 34,
-      "points_adjustment": 0,
-      "rank_delta": -1
     },
     {
       "position": 13,
