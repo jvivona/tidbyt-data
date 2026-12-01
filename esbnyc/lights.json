@@ -22,13 +22,17 @@
     },
     {
       "date": "2026-12-01",
-      "title": "Colors of the new Miss Universe&#039;s national flag — confirmed night of Nov 24",
-      "description": "",
+      "title": "Red, White, and Blue",
+      "description": "In celebration of 2026 Miss Universe",
       "colors": [
-        "#ffffff"
+        "#ff0000",
+        "#ffffff",
+        "#0000ff"
       ],
       "color_names": [
-        "white"
+        "red",
+        "white",
+        "blue"
       ],
       "frames": null,
       "frame_names": null,
@@ -36,7 +40,7 @@
       "signature": false,
       "celebrity_visit": true,
       "image": null,
-      "needs_review": true
+      "needs_review": false
     },
     {
       "date": "2026-12-02",
